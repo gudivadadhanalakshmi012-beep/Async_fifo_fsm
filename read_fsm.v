@@ -1,15 +1,5 @@
 `timescale 1ns / 1ps
-//////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer:  
-// Create Date: 19.12.2026 14:33:17
-// Design Name: 
-// Module Name: read_fsm
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Revision 0.01 - File Created
-//////////////////////////////////////////////////////////////////////////////////
+
 module read_fsm (
     input wire clkB,
     input wire reset,
