@@ -1,16 +1,5 @@
 `timescale 1ns / 1ps
-//////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: 
-// 
-// Create Date: 19.12.2026 14:32:45
-// Design Name: 
-// Module Name: write_fsm
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Revision 0.01 - File Created
-//////////////////////////////////////////////////////////////////////////////////
+
 module write_fsm (
     input wire clkA,
     input wire reset,
